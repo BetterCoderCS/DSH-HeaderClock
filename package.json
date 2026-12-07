@@ -1,6 +1,6 @@
 {
   "name": "@local/header-clock",
-  "version": "1.2.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "description": "Shows the current 24-hour time and a Pomodoro timer in the Session header's top-right corner.",
