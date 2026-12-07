@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Header Clock",
+    "description": "Shows the current 24-hour time in the Session header's top-right corner, with a Pomodoro timer offering 15, 30, 60, 120 and 180 minute presets plus custom minutes."
+  }
+}
